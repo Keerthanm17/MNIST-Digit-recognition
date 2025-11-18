@@ -1,4 +1,4 @@
-1<center>
+<center>
 
 # Digit-DL – Handwritten Digit Recognition
 
